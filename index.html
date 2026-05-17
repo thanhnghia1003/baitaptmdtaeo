@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Học HTML cơ bản | AEO Website</title>
+
+    <meta name="description"
+        content="Website học HTML cơ bản dành cho người mới bắt đầu. Tìm hiểu HTML, CSS và JavaScript dễ dàng.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- AEO Schema -->
+    <script type="application/ld+json">
+    {
+      "@context":"https://schema.org",
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"HTML là gì?",
+          "acceptedAnswer":{
+            "@type":"Answer",
+            "text":"HTML là ngôn ngữ dùng để tạo cấu trúc website."
+          }
+        },
+        {
+          "@type":"Question",
+          "name":"CSS dùng để làm gì?",
+          "acceptedAnswer":{
+            "@type":"Answer",
+            "text":"CSS dùng để thiết kế giao diện website."
+          }
+        }
+      ]
+    }
+    </script>
+
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">
+            F-HTML
+        </div>
+
+        <nav>
+            <a href="#home">Trang chủ</a>
+            <a href="#about">Giới thiệu</a>
+            <a href="#courses">Khóa học</a>
+            <a href="#faq">FAQ</a>
+        </nav>
+
+        <button onclick="darkMode()">
+            Dark Mode
+        </button>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>Học HTML dễ dàng cho người mới</h1>
+
+            <p>
+                Website hướng dẫn HTML, CSS và JavaScript hoàn toàn miễn phí.
+            </p>
+
+            <button onclick="showMessage()">
+                Bắt đầu học
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+
+    <section class="about" id="about">
+
+        <h2>HTML là gì?</h2>
+
+        <p>
+            HTML là ngôn ngữ đánh dấu siêu văn bản dùng để xây dựng cấu trúc website.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>HTML</h3>
+                <p>Tạo cấu trúc website</p>
+            </div>
+
+            <div class="card">
+                <h3>CSS</h3>
+                <p>Thiết kế giao diện</p>
+            </div>
+
+            <div class="card">
+                <h3>JavaScript</h3>
+                <p>Tạo chức năng động</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- COURSE -->
+
+    <section class="courses" id="courses">
+
+        <h2>Khóa học nổi bật</h2>
+
+        <div class="course-list">
+
+            <div class="course">
+                <h3>HTML Cơ Bản</h3>
+                <p>Học từ cơ bản đến nâng cao.</p>
+            </div>
+
+            <div class="course">
+                <h3>CSS Flexbox</h3>
+                <p>Thiết kế layout hiện đại.</p>
+            </div>
+
+            <div class="course">
+                <h3>JavaScript Beginner</h3>
+                <p>Làm website có tương tác.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FAQ -->
+
+    <section class="faq" id="faq">
+
+        <h2>Câu hỏi thường gặp</h2>
+
+        <div class="faq-item">
+            <h3>HTML dùng để làm gì?</h3>
+            <p>HTML giúp tạo cấu trúc cho website.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>CSS là gì?</h3>
+            <p>CSS dùng để trang trí giao diện website.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>JavaScript có khó không?</h3>
+            <p>JavaScript khá dễ nếu học từng bước.</p>
+        </div>
+
+    </section>
+
+    <footer>
+
+        <p>
+            © 2026 F-HTML Website | Thiết kế phục vụ AEO/AIEO
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
